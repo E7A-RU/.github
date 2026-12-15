@@ -64,7 +64,7 @@
 | Компонент | Зона ответственности | Фактическая граница |
 | :--- | :--- | :--- |
 | **[Core](https://github.com/E7A-RU/core)** | Дизайн-система, React UI, typed SDK/contracts, необязательный Product Starter | Библиотеки и контракты; версии и поддержка — в [Core UI support](https://github.com/E7A-RU/.github/blob/main/CORE_UI_SUPPORT.md) |
-| **[Identity](https://github.com/E7A-RU/identity)** | Person / Account / Organization / Workspace, Product Trust, централизованные grants и OIDC | Реализация и эксплуатационная приёмка развиваются; готовность для реальных пользователей не заявляется |
+| **[Identity](https://id.e7a.ru/)** | Личный кабинет, безопасность входа, приглашения и членство в организациях | Пилот по приглашению · 0.1.0-rc.6 |
 | **[Platform](https://github.com/E7A-RU/platform)** | Delivery/СГДС, trusted Jobs, Connectors, Results | Самостоятельная Foundation capability, ещё не RUNNING |
 | **[Laboratory](https://github.com/E7A-RU/laboratory)** | Product Factory: Wizard, три Product Kit, QA, Sandbox, Release Gate | Планируемый продукт, не универсальный backend |
 | **[Infra](https://github.com/E7A-RU/infra)** | Инвентарь серверов, окружения, секреты, backup/recovery, контролируемые релизы | Отдельная эксплуатационная граница; общая платформа ещё не подтверждена |
