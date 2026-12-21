@@ -12,6 +12,7 @@
 | Понять границы продуктов и общих компонентов | [Ecosystem Charter](governance/ecosystem-charter.md) · [Dependency ownership](governance/dependency-ownership.md) |
 | Начать или продолжить продуктовую работу | [Product Stewardship](governance/product-stewardship.md) · [Lifecycle](governance/product-lifecycle-checklists.md) · [шаблон передачи](governance/templates/product-maintainership.md) |
 | Найти направление развития | [Roadmap](governance/roadmap.md) · [M1 Product-in-Use](governance/growth-strategy-and-first-milestone.md) |
+| Оценить ресурсы, сервер и бюджет переезда | [Ресурсная модель E7A · 21.12.2026](governance/ecosystem-server-capacity-and-budget-2026-12-21.md) |
 | Использовать фирменные материалы | [Brand Usage Policy](BRAND_POLICY.md) · [Brandbook](brandbook/README.md) |
 | Изучить юридические исследования | [Индекс исследований](legal/README.md); проверять дату и актуальность каждого документа |
 
